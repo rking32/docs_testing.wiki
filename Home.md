@@ -1,1 +1,1 @@
-Welcome to the docs_testing wiki! hahaa
+Welcome to the docs_testing wiki!
